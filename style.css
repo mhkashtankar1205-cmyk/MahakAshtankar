@@ -1,0 +1,175 @@
+.hello{
+    opacity: 0.3;
+    font-family:'playfair display',serif;
+    color: rgb(172, 189, 215);
+    text-align: center;
+    padding: 0%;
+}
+body{
+    margin=0;
+    background-color: #0f172a;
+    font='Poppins',sans-serif;
+    color: rgb(83, 67, 83);
+    scroll-behavior: smooth;
+    
+}
+/*heading font*/
+h3{
+    font-family: 'Playfair Display',serif ;
+    color: rgb(83, 67, 83);
+}
+h1,h2{
+    font-family: 'Playfair Display',serif ;
+    color: whitesmoke;
+    text-align: center;
+}
+/*header*/
+.hero{
+    text-align: center;
+    padding: 80px 20px;
+    background: #1e293b;
+    color:antiquewhite
+}
+.profile{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid grey;
+}
+.profile:hover{
+    transform: scale(1.05);
+    border-color: #a1bbee;
+}
+.tagline{
+    opacity: 0.8;
+}
+
+.button{
+    margin-top:10px;
+    padding:8px 15px;
+    border: none;
+    background-color: #a1bbee;
+    color: beige;
+    cursor: pointer;
+    border-radius: 5PX;
+}
+i{
+    margin-right: 5px;
+    color: #a1bbee;
+}
+nav i{
+        margin-right:5px;
+}/*NAV*/
+nav{
+    display: flex;
+    justify-content: center;
+    background-color: #333;
+    align-items: center;
+}
+nav a {
+    color: whitesmoke;
+    padding: 15px;
+    text-decoration: none;
+    transition: 0.3s;
+    
+
+}
+nav a:hover{
+    background-color: #a1bbee;
+}
+.info{
+    background: white ;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px grey;
+    transition: 0.3s;
+}
+.info:hover{
+    transform: translateY(-5px);
+}
+
+/*headingss*/
+h2{
+    border-bottom: 2px solid rgb(137, 100, 137);
+    display: inline-block;
+    margin-bottom: 10px;
+
+}
+
+/*skills*/
+.skills{
+    display: flex;
+    flex-wrap:wrap ;
+    gap: 10px;
+}
+.skills span{
+    background: #a1bbee;
+    color: beige;
+    padding: 8px 14px;
+    border-radius: 14px;
+    font-size: 14px;
+}
+.Education {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/*project*/
+.box{
+    
+    padding: 15px;
+    margin-top: 10px;
+    padding: 10px 15px;
+    border-left: 5px solid #a1bbee;
+    transition: 0.3s;
+}
+/*footer*/
+footer{
+    text-align: center;
+    padding: 15px;
+    background: #1E1E2F;
+    COLOR:rgb(149, 120, 120);
+
+}
+/*dark mode*/
+.dark{
+    background: #121212;
+    color:white;
+}
+.dark .info{
+    background: #1E1E2F;
+}
+.dark nav{
+    background: #000;
+
+}
+@media (max-width:600px){
+    .profile{
+        width: 150px;
+        height: 150px;
+    }
+    .hero{
+        padding: 40px 10px;
+    }
+    .tagline{
+        font-size: 14px;
+    }
+    nav{
+        flex-direction: column;
+    }
+    .info{
+        margin: 10px;
+    }
+    .skills{
+        justify-content: center;
+    }
+    header h1{
+        font-size: 25px;
+    }
+    .section{
+        padding: 30px 15pxpx;
+    }   
+}
